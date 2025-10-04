@@ -69,11 +69,15 @@ public class Biblioteca {
     }
     
     public void mostrarAutoresDisponibles(){
-        for (Libro elemento:libros){
-            System.out.println("Autores disponibles:\n");
-            elemento.mostrarAutor();
-        }
+        List <String> lAutores = new ArrayList<>();
+        System.out.println("Autores disponibles:");
         
+        for (Libro elemento:libros){
+            if(!lAutores.contains(elemento.mostrarAutor())){
+                lAutores.add(elemento.mostrarAutor());
+                System.out.println(elemento.mostrarAutor());
+            }
+        }
     }
 
     @Override

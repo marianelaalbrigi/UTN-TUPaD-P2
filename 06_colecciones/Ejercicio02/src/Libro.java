@@ -56,8 +56,8 @@ public class Libro {
                            +",\n Autor: "+autor.getNombre()+"}\n");
     }
     
-    public void mostrarAutor(){
-        System.out.println(autor.getNombre()+" ("+ autor.getNacionalidad()+")");
+    public String mostrarAutor(){
+        return autor.getNombre();
     }
     
     @Override
