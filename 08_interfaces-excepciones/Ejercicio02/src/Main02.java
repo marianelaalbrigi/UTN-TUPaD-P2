@@ -1,4 +1,6 @@
 
+import java.util.Scanner;
+
 public class Main02 {
 
     public static void main(String[] args) {
@@ -20,7 +22,18 @@ public class Main02 {
         //Método 1 leer archivos -ruta incorrecta 
         //metodos.leerArchivoPri(""); 
        
-        //Método Validación de edad 
+        //Excepcion Validación de edad 
+        Scanner input = new Scanner(System.in);
+        System.out.println("Ingrese su edad: ");
+        int edad = input.nextInt();
+        if (edad<=0 || edad>=120){
+            throw new EdadInvalidaException("Debe ingresar una edad mayor a cero y menor a 120años.");
+        } 
+        else {
+            System.out.println("La edad ingresada es: "+ edad);        
+        }
+    
+        
         //metodos.validarEdad(120);
        
         //Método leer archivos -ruta incorrecta
